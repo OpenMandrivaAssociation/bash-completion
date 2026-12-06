@@ -4,7 +4,7 @@
 Summary:	Programmable completion for bash
 Name:		bash-completion
 Epoch:		2
-Version:	2.18.0
+Version:	2.19.0
 Release:	1
 Group:		Shells
 License:	GPLv2
@@ -13,7 +13,7 @@ Source0:	https://github.com/scop/bash-completion/releases/download/%{version}/%{
 # libarchive tar is better than gtar in many ways -- among other things
 # its ability to un"tar" zip files, iso files and more. Let's teach
 # bash-completions what our tar can do.
-Patch11:	bash-completion-2.18.0-tar-libarchive-extras.patch
+Patch11:	bash-completion-2.19.0-tar-libarchive-extras.patch
 BuildArch:	noarch
 BuildSystem:	autotools
 
